@@ -68,7 +68,7 @@ const HL_ID = 'hermes-mark-words-hl'
 const LOCALES = {
   en: {
     title: 'Mark Words',
-    enabledLabel: 'Enable term marking',
+    enabledLabel: 'Enable marking',
     enabledHint: 'Underline the words in assistant replies that are worth doubting; hover for an explanation and ready-to-ask follow-ups.',
     kindTerm: 'Term',
     kindAbbrev: 'Abbreviation',
@@ -77,7 +77,7 @@ const LOCALES = {
     noteLabel: 'Uncertainty & source',
     fillTitle: 'Put this question in the composer',
     fillFailed: 'Could not write to the composer',
-    rescan: 'Glossary: rescan the last reply',
+    rescan: 'Mark Words: rescan the last reply',
     ignoreAction: 'Ignore this word',
     ignoreTitle: 'Keep this word unmarked until you restore it in settings',
     ignoredLabel: 'Ignored words',
@@ -95,7 +95,7 @@ const LOCALES = {
   },
   zh: {
     title: '标词助手',
-    enabledLabel: '启用术语标注',
+    enabledLabel: '启用标记',
     enabledHint: '给助手回复里有疑点的词加下划线，悬停弹出解释和能直接问出口的追问。',
     kindTerm: '术语',
     kindAbbrev: '缩写',
@@ -104,7 +104,7 @@ const LOCALES = {
     noteLabel: '不确定性与来源',
     fillTitle: '把这个问题填进输入框',
     fillFailed: '没能写入输入框',
-    rescan: '术语：重新扫描上一条回复',
+    rescan: '标词助手：重新扫描上一条回复',
     ignoreAction: '忽略此词',
     ignoreTitle: '一直不再标记，直到你在设置里恢复',
     ignoredLabel: '已忽略的词',

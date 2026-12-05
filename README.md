@@ -43,7 +43,7 @@ hermes plugins install hey-yx/hermes-mark-words
 
 Then open Settings → Plugins, find Mark Words and switch its Desktop half on. A package installed this way ships that half off until you enable it.
 
-To check it works: send yourself a reply that uses a made-up term, for example "the queue hit zeroframe between two deploy frames". A thin red wavy line appears under the invented word within a second of the reply finishing, and hovering it opens the explanation.
+To check it works: ask the assistant for a reply that uses a made-up term, for example "the queue hit zeroframe between two deploy frames". A thin red wavy line appears under the invented word within a second of the reply finishing, and hovering it opens the explanation.
 
 Installing from a checkout instead of the catalog:
 
